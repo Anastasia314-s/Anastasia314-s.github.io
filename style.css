@@ -2,6 +2,9 @@ html,
 body {
     margin: 0;
     padding: 0;
+    min-width: 1920px;
+    width: 1920px;
+    overflow-x: auto;
 }
 
 header {
